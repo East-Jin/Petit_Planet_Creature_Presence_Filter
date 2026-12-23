@@ -8,14 +8,16 @@
 
 - **在线网页（GitHub Pages）**：<https://east-jin.github.io/Petit_Planet_Creature_Presence_Filter/>
 - **GitHub 仓库**：<https://github.com/East-Jin/Petit_Planet_Creature_Presence_Filter>
-- **网页文件**：[生物出没筛选器.html](https://github.com/East-Jin/Petit_Planet_Creature_Presence_Filter/blob/main/%E7%94%9F%E7%89%A9%E5%87%BA%E6%B2%A1%E7%AD%9B%E9%80%89%E5%99%A8.html)
-- **Excel 图鉴**：[星布谷地生物图鉴.xlsx](https://github.com/East-Jin/Petit_Planet_Creature_Presence_Filter/blob/main/%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0%E7%94%9F%E7%89%A9%E5%9B%BE%E9%89%B4.xlsx)
+- **直接打开网页**：[生物出没筛选器.html](https://east-jin.github.io/Petit_Planet_Creature_Presence_Filter/%E7%94%9F%E7%89%A9%E5%87%BA%E6%B2%A1%E7%AD%9B%E9%80%89%E5%99%A8.html)
+- **Excel 图鉴**：[星布谷地生物图鉴.xlsx](https://east-jin.github.io/Petit_Planet_Creature_Presence_Filter/%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0%E7%94%9F%E7%89%A9%E5%9B%BE%E9%89%B4.xlsx)
+
+> 以上网页和文件链接直接指向 GitHub Pages 上的在线地址；点击即可打开网页或下载 Excel。GitHub 仓库链接用于查看源文件。
 
 ## 文件
 
-- `生物出没筛选器.html`：单文件网页，317 种生物的数据与图片全部内嵌，无需服务器或联网，可直接在浏览器打开。
-- `星布谷地生物图鉴.xlsx`：完整的生物图鉴 Excel，含水生生物、陆地生物、海岸生物及详细资料。
-- `index.html`：GitHub Pages 跳转入口，自动打开 `生物出没筛选器.html`。
+- [生物出没筛选器.html](https://east-jin.github.io/Petit_Planet_Creature_Presence_Filter/%E7%94%9F%E7%89%A9%E5%87%BA%E6%B2%A1%E7%AD%9B%E9%80%89%E5%99%A8.html)：单文件网页，317 种生物的数据与图片全部内嵌，无需服务器或联网，可直接在浏览器打开。
+- [星布谷地生物图鉴.xlsx](https://east-jin.github.io/Petit_Planet_Creature_Presence_Filter/%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0%E7%94%9F%E7%89%A9%E5%9B%BE%E9%89%B4.xlsx)：完整的生物图鉴 Excel，含水生生物、陆地生物、海岸生物及详细资料。
+- [index.html](https://east-jin.github.io/Petit_Planet_Creature_Presence_Filter/)：GitHub Pages 跳转入口，自动打开 `生物出没筛选器.html`。
 
 ## 页面功能
 
