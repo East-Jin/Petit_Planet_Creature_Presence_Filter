@@ -1343,6 +1343,7 @@ h1 span { color: var(--teal-2); }
 
 
 
+
 (function () {
   "use strict";
 
@@ -1536,7 +1537,7 @@ h1 span { color: var(--teal-2); }
     saveCollection();
     syncCollectionUI();
     renderCollectionProgress();
-    update();
+    if (state.collection !== "all") update();
   }
   function toggleCollected(id) {
     setCollected(id, !collectedSet.has(id));
@@ -2009,10 +2010,13 @@ h1 span { color: var(--teal-2); }
       var card = cardMap.get(c.id);
       if (card) card.hidden = !visibleIds.has(c.id);
     });
-    results.forEach(function (c) {
-      var card = cardMap.get(c.id);
-      if (card) els.grid.appendChild(card);
-    });
+    if (els.grid.dataset.sort !== state.sort) {
+      sortResults(CREATURES).forEach(function (c) {
+        var card = cardMap.get(c.id);
+        if (card) els.grid.appendChild(card);
+      });
+      els.grid.dataset.sort = state.sort;
+    }
     els.count.textContent = results.length;
     els.category.value = state.category;
     els.collectionFilter.value = state.collection;
